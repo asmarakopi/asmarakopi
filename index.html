@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daftar Menu — Asmarakopi Trawas</title>
+  <meta name="description" content="Daftar menu kopi Asmarakopi Trawas — signature blend, manual brew, kopi susu, cold brew, dan minuman non-kopi."/>
+  <style>
+    :root{
+      --gold:#b88b3a;
+      --black:#0b0b0b;
+      --muted:#666;
+      --bg:#ffffff;
+      --container-max:960px;
+      font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--black);}
+    .wrap{max-width:var(--container-max);margin:40px auto;padding:24px;}
+    header{display:flex;align-items:center;gap:18px;margin-bottom:28px;}
+    .logo{width:84px;height:84px;display:block;}
+    h1{font-size:28px;margin:0;}
+    .subtitle{color:var(--muted);margin-top:6px;font-size:14px;}
+    .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:20px;}
+    .card{border:1px solid #eee;border-radius:10px;padding:16px;background:#fff;box-shadow:0 6px 20px rgba(12,12,12,0.04);}
+    .card h3{margin:0 0 8px 0;font-size:18px;}
+    .item{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #f0f0f0;}
+    .item:last-child{border-bottom:0;}
+    .price{color:var(--gold);font-weight:600;}
+    .desc{color:var(--muted);font-size:13px;margin-top:6px;}
+    .section-title{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+    .btn-order{display:inline-block;margin-top:12px;padding:10px 16px;background:var(--gold);color:#fff;border-radius:8px;text-decoration:none;font-weight:600;}
+    footer{margin-top:28px;color:var(--muted);font-size:13px;}
+    @media(max-width:520px){
+      header{flex-direction:row;gap:12px;}
+      .logo{width:64px;height:64px;}
+      h1{font-size:20px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img class="logo" src="logo.png" alt="AsmaraKopi Trawas logo" />
+      <div>
+        <h1>Daftar Menu — Asmarakopi Trawas</h1>
+        <div class="subtitle">Nikmati racikan kopi pilihan kami — biji lokal, teknik seduh rapi.</div>
+      </div>
+    </header>
+
+    <main>
+      <div class="menu-grid">
+        <section class="card">
+          <div class="section-title"><h3>☕ Kopi Signature</h3></div>
+          <div class="item"><div><strong>Asmara Blend</strong><div class="desc">Racikan rumah: cokelat & aftertaste manis.</div></div><div class="price">Rp25.000</div></div>
+          <div class="item"><div><strong>Trawas Honey Coffee</strong><div class="desc">Arabika fermentasi madu — lembut & floral.</div></div><div class="price">Rp30.000</div></div>
+          <div class="item"><div><strong>Kopi Gayo Premium</strong><div class="desc">Kaya rasa, sedikit asam, aroma rempah.</div></div><div class="price">Rp35.000</div></div>
+        </section>
+
+        <section class="card">
+          <div class="section-title"><h3>🫗 Kopi Manual Brew</h3></div>
+          <div class="item"><div><strong>V60</strong><div class="desc">Ekstraksi bersih, highlighting origin.</div></div><div class="price">Rp28.000</div></div>
+          <div class="item"><div><strong>French Press</strong><div class="desc">Body penuh & mouthfeel hangat.</div></div><div class="price">Rp28.000</div></div>
+          <div class="item"><div><strong>Aeropress</strong><div class="desc">Kopi pekat, cepat, dan bersih.</div></div><div class="price">Rp26.000</div></div>
+          <div class="item"><div><strong>Syphon</strong><div class="desc">Visual brewing, rasa halus.</div></div><div class="price">Rp40.000</div></div>
+        </section>
+
+        <section class="card">
+          <div class="section-title"><h3>🥛 Kopi Susu & Varian Dingin</h3></div>
+          <div class="item"><div><strong>Es Kopi Asmara</strong><div class="desc">Espresso + susu segar + gula aren.</div></div><div class="price">Rp27.000</div></div>
+          <div class="item"><div><strong>Caramel Latte</strong><div class="desc">Manis lembut, cocok untuk pemula.</div></div><div class="price">Rp30.000</div></div>
+          <div class="item"><div><strong>Hazelnut Latte</strong><div class="desc">Aroma kacang yang hangat.</div></div><div class="price">Rp30.000</div></div>
+          <div class="item"><div><strong>Cold Brew Asmara</strong><div class="desc">Diseduh 12 jam, rasa halus & light.</div></div><div class="price">Rp35.000</div></div>
+        </section>
+
+        <section class="card">
+          <div class="section-title"><h3>🍰 Non-Kopi</h3></div>
+          <div class="item"><div><strong>Matcha Latte</strong><div class="desc">Matcha premium, creamy.</div></div><div class="price">Rp28.000</div></div>
+          <div class="item"><div><strong>Red Velvet</strong><div class="desc">Minuman cokelaty dengan twist red velvet.</div></div><div class="price">Rp28.000</div></div>
+          <div class="item"><div><strong>Cokelat Panas</strong><div class="desc">Klasik & menghangatkan.</div></div><div class="price">Rp25.000</div></div>
+          <div class="item"><div><strong>Teh Lemon Madu</strong><div class="desc">Segar & menenangkan.</div></div><div class="price">Rp22.000</div></div>
+        </section>
+      </div>
+      <div style="margin-top:20px;">
+        <a class="btn-order" href="/order">Pesan Sekarang</a>
+      </div>
+      <footer>
+        <p>Catatan: Harga dapat berubah. Untuk pesanan besar atau menu khusus (kopi single origin, roasting, dsb.) silakan hubungi kami.</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
